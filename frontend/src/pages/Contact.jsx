@@ -101,7 +101,7 @@ export default function Contact() {
             "contactPoint": {
               "@type": "ContactPoint",
               "telephone": "+91-7014264024",
-              "email": "info.apporigo@gmail.com",
+              "email": "connect@apporigotechnologies.co.in",
               "contactType": "Customer Support",
               "areaServed": "IN",
               "availableLanguage": ["en", "Hindi"]
