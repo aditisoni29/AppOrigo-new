@@ -35,6 +35,7 @@ async function connectToDatabase() {
   }
 }
 
+
 // Get database instance
 async function getDatabase() {
   if (!db) {
@@ -42,6 +43,7 @@ async function getDatabase() {
   }
   return db;
 }
+
 
 // Get comments collection
 async function getCommentsCollection() {
