@@ -268,7 +268,7 @@ export default function Contact() {
                 </div>
                 <div className="flex items-center space-x-4">
                   <Mail className="text-[#e29349]" />
-                  <p>info.apporigo@gmail.com</p>
+                  <p>connect@apporigotechnologies.co.in</p>
                 </div>
                 <div className="pt-6 border-t border-gray-700">
                   <p className="text-gray-400 mb-4">Working Hours:</p>

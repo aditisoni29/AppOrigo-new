@@ -82,7 +82,7 @@ const PrivacyPolicy = () => {
                 <h2>12. Contact Information</h2>
                 <address>
                 <strong>AppOrigo LLP</strong><br />
-                info.apporigo@gmail.com<br />
+                connect@apporigotechnologies.co.in<br />
                     B-83, Nandpuri colony, Hawa Sadak, Jaipur (Rajasthan), 302019.
                 </address>
             </section>

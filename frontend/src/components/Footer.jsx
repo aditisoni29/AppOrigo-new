@@ -40,7 +40,7 @@ export default function Footer() {
     },
     { 
       name: "Mail",
-      url: "mailto:info.apporigo@gmail.com",
+      url: "mailto:connect@apporigotechnologies.co.in",
       icon: Mail,
       color: "mail"
     }
@@ -49,8 +49,8 @@ export default function Footer() {
   const contactInfo = [
     {
       icon: Mail,
-      text: "info.apporigo@gmail.com",
-      href: "mailto:info.apporigo@gmail.com"
+      text: "connect@apporigotechnologies.co.in",
+      href: "mailto:connect@apporigotechnologies.co.in"
     },
   ];
 

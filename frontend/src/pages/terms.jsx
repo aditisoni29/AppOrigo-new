@@ -75,7 +75,7 @@ const terms = () => {
                 <p>For questions or concerns about these Terms and Conditions, you can reach out to us at:</p>
                 <address>
                 <strong>AppOrigo LLP</strong><br />
-                info.apporigo@gmail.com<br />
+                connect@apporigotechnologies.co.in<br />
                 +91-9711254544<br />
                 Jaipur, Rajasthan
                 </address>
